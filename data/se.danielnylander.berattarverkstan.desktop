@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Story Workshop
+Name[sv]=Berättarverkstan
+GenericName=Story Workshop
+Comment=Narrative building and story sequencing for language therapy
+Comment[sv]=Berättande och sekvensering för språkterapi
+Exec=berattarverkstan
+Icon=se.danielnylander.berattarverkstan
+Terminal=false
+Categories=GNOME;GTK;Education;Accessibility;Autismappar
+Keywords=autism;dyspraxia;speech;therapy;accessibility;children;
+Keywords[sv]=autism;dyspraxi;tal;terapi;tillgänglighet;barn;
