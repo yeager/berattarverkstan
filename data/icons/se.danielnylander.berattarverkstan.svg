@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect width="128" height="128" rx="16" fill="#3584e4"/><text x="64" y="80" text-anchor="middle" font-size="48" fill="white">🗣️</text></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Create and sequence stories</title>
+  <defs><linearGradient id="background" x2="0" y2="1"><stop stop-color="#9a7ce1"/><stop offset="1" stop-color="#6542a5"/></linearGradient></defs>
+  <rect x="8" y="12" width="112" height="110" rx="25" fill="#6542a5"/>
+  <rect x="8" y="6" width="112" height="110" rx="25" fill="url(#background)"/>
+  <path d="M22 37q21-8 42 5 21-13 42-5v56q-21-7-42 5-21-12-42-5Z" fill="#fff"/><path d="M64 43v54" stroke="#c5afea" stroke-width="4"/><rect x="31" y="51" width="23" height="17" rx="3" fill="#86d5c9"/><path d="M32 78h20m-20 8h15M76 78h20m-20 8h15" stroke="#b1a1d6" stroke-width="4" stroke-linecap="round"/><path d="m87 45 4 9 10 1-8 7 2 10-8-5-9 5 2-10-7-7 10-1Z" fill="#ffca58"/>
+</svg>
